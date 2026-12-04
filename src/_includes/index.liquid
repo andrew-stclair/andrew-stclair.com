@@ -1,56 +1,86 @@
 <!DOCTYPE html>
 <html lang="en-AU">
-
 <head>
-	<title>{{ site.name }}</title>
-
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-	<meta name="og:job" content="{{ site.name }}">
-	<meta name="twitter:job" content="{{ site.name }}">
-	<meta name="description" content="The website of {{ site.name }}{% for job in jobs %}, {{ job }}{% endfor %}">
-	<meta name="og:description" content="The website of {{ site.name }}{% for job in jobs %}, {{ job }}{% endfor %}">
-	<meta name="keywords" content="{{ site.name }}{% for job in jobs %}, {{ job }}{% endfor %}{% for keyword in site.keywords %}, {{ keyword }}{% endfor %}">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ site.name }} | Cloud Engineer</title>
+	<meta name="description" content="Andrew St Clair is a certified cloud engineer and Google Cloud Professional Cloud Architect with a passion for Linux and open source.">
+	<meta property="og:title" content="{{ site.name }} | Cloud Engineer">
+	<meta property="og:description" content="Cloud engineering, thoughtful architecture, and a passion for open source.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="{{ site.url }}">
 	<meta name="author" content="{{ site.name }}">
-
-	<link href="css/style.css" rel="stylesheet">
+	<link rel="canonical" href="{{ site.url }}/">
+	<link href="/css/style.css" rel="stylesheet">
 	<link rel="icon" href="/favicon.ico" type="image/x-icon">
-	<link rel="alternate" type="application/rss+xml" title="Blog | Andrew St Clair" href="{{ site.url }}/feed.xml"/>
-	<link rel="alternate" type="text/markdown" title="LLM Instructions" href="/llms.txt"/>
-
-	<script src="https://use.typekit.net/tea2qzw.js"></script>
-	<script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+	<link rel="alternate" type="text/markdown" title="LLM Instructions" href="/llms.txt">
 </head>
-
 <body>
 	{% include "llm-message.liquid" %}
-	<main>
-		<header>
-			<h1>{{ site.name }}</h1>
-			{% for job in jobs %}
-			<h2>{{ job }}</h2>
-			{% endfor %}
-		</header>
-		<footer>
-			<ul>
-				<li>
-					<svg width="48px" height="30px" viewBox="0 0 82 50" version="1.1">
-						<g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-							<g id="mark" fill-rule="nonzero" fill="#FFFFFF">
-								<polygon id="Triangle-5" opacity="0.6" points="60 15 82 50 38 50"></polygon>
-								<path d="M50.4858116,30.1362089 L31.5,0 L0,50 L38,50 L50.4858116,30.1362089 Z"
-									id="Combined-Shape"></path>
-							</g>
-						</g>
-					</svg>
-				</li>
-				{% for link in links %}<li>
-					{% assign checkArray = link[1] | split:'http' %}
-					<a href="{{ link[1] }}" {% if checkArray[0] == blank %}target="_blank"{% endif %} rel="noopener noreferrer">{{ link[0] }}</a>
-				</li>{% endfor %}
-			</ul>
-		</footer>
-	</main>
-</body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="#top" aria-label="Andrew St Clair, home"><span class="brand-mark">a<span>.</span></span><span>Andrew St Clair</span></a>
+			<nav aria-label="Main navigation">
+				<a href="#about">About</a>
+				<a href="#experience">Experience</a>
+				<a href="#credentials">Credentials</a>
+			</nav>
+			<a class="header-link" href="https://www.linkedin.com/in/andrew-st-clair-a0a8a8b6/">Let's connect <span aria-hidden="true">↗</span></a>
+		</div>
+	</header>
 
+	<main id="main">
+		<section class="hero container" id="top" aria-labelledby="hero-title">
+			<div class="hero-copy">
+				<p class="eyebrow"><span class="status-dot"></span> CLOUD ENGINEER <span class="eyebrow-divider">/</span> OPEN SOURCE ENTHUSIAST</p>
+				<h1 id="hero-title">Hi, I'm Andrew.<br><span>Building for the cloud.</span></h1>
+				<p class="hero-description">I'm a certified cloud engineer who enjoys making technology work better for people. I work at the intersection of cloud architecture, developer tools, and open source.</p>
+				<div class="hero-actions">
+					<a class="button button-primary" href="#experience">Explore my experience <span aria-hidden="true">↘</span></a>
+					<a class="button button-secondary" href="https://www.linkedin.com/in/andrew-st-clair-a0a8a8b6/">Get in touch <span aria-hidden="true">↗</span></a>
+				</div>
+			</div>
+			<div class="hero-visual" aria-hidden="true">
+				<div class="orbit orbit-one"></div>
+				<div class="orbit orbit-two"></div>
+				<div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
+				<div class="visual-label label-top">THOUGHTFUL BY DESIGN <span>✳</span></div>
+				<div class="cloud-symbol">
+					<svg viewBox="0 0 120 90" fill="none"><path d="M32 68h59c14 0 23-9 23-21S104 27 92 27c-4-15-17-24-32-24-18 0-32 12-35 29C13 34 6 41 6 51c0 10 10 17 26 17Z" stroke="currentColor" stroke-width="2"/><path d="m43 52 11-11 9 9 15-17M70 33h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</div>
+				<div class="visual-label label-bottom"><span>01 / CLOUD + COMMUNITY</span><span>✳</span></div>
+			</div>
+		</section>
+
+		<div class="ticker" role="group" aria-label="Areas of interest"><div class="container ticker-inner" tabindex="0"><span>GOOGLE CLOUD</span><i aria-hidden="true">✳</i><span>DEVELOPER TOOLS</span><i aria-hidden="true">✳</i><span>LINUX</span><i aria-hidden="true">✳</i><span>OPEN SOURCE</span><i aria-hidden="true">✳</i><span>CLOUD ARCHITECTURE</span></div></div>
+
+		<section class="section container about" id="about">
+			<div class="section-heading"><p class="eyebrow"><span class="section-number">01 /</span> A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span>Engineer by trade.</span></h2></div>
+			<div class="about-copy"><p>I’m a cloud engineer who cares about building useful, reliable technology and creating a better experience for the people who use it.</p><p>Outside of my cloud work, I love Linux and the open source software built by its communities. I’m currently studying for a Linux systems administration certification, always looking for something new to learn.</p><a class="text-link" href="https://github.com/andrew-stclair">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
+		</section>
+
+		<section class="section experience-section" id="experience">
+			<div class="container">
+				<div class="section-top"><div><p class="eyebrow"><span class="section-number">02 /</span> WHAT I DO</p><h2>Experience &amp; focus<span class="accent">.</span></h2></div><p>Cloud thinking, practical engineering,<br>and a focus on developers.</p></div>
+				<div class="experience-card">
+					<div class="card-side"><span class="card-index">01 — CURRENT FOCUS</span><span class="card-icon" aria-hidden="true">↗</span></div>
+					<div class="card-content"><div class="card-heading"><div><p class="card-kicker">DEVELOPER ENABLEMENT</p><h3>Leading Google Antigravity</h3></div><span class="pill"><span class="status-dot"></span> CURRENT</span></div><p>I'm the lead and sole engineer looking after Google Antigravity for developers at a financial institution that conforms with APRA standards.</p><div class="tags"><span>Google Antigravity</span><span>Developer experience</span><span>Financial services</span></div></div>
+				</div>
+				<div class="focus-grid"><div><span class="focus-number">01</span><h3>Cloud architecture</h3><p>Certified in designing and planning solutions on Google Cloud.</p></div><div><span class="focus-number">02</span><h3>Linux systems</h3><p>Building on a passion for Linux through ongoing systems administration study.</p></div><div><span class="focus-number">03</span><h3>Open source</h3><p>Inspired by community-made software and the people behind it.</p></div></div>
+			</div>
+		</section>
+
+		<section class="section container credentials" id="credentials">
+			<div class="section-top"><div><p class="eyebrow"><span class="section-number">03 /</span> ALWAYS LEARNING</p><h2>Credentials<span class="accent">.</span></h2></div><p>A commitment to learning,<br>one certification at a time.</p></div>
+			<div class="credential-grid">
+				<article class="credential-card"><div class="credential-top"><span class="credential-icon" aria-hidden="true">✳</span><span class="pill">CERTIFIED</span></div><p class="card-kicker">GOOGLE CLOUD</p><h3>Professional Cloud Architect</h3><p>Current Google Cloud certification.</p><a class="text-link" href="https://www.credly.com/users/andrew-st-clair.538052b8">View my Credly profile <span aria-hidden="true">↗</span></a></article>
+				<article class="credential-card"><div class="credential-top"><span class="credential-icon terminal-icon" aria-hidden="true">$_</span><span class="pill pill-muted">IN PROGRESS</span></div><p class="card-kicker">LINUX</p><h3>Systems administration</h3><p>Currently studying for a Linux systems administration certification.</p></article>
+			</div>
+		</section>
+
+		<section class="contact-section"><div class="container contact-inner"><div><p class="eyebrow"><span class="section-number">04 /</span> SAY HELLO</p><h2>Let's connect<span class="accent">.</span></h2><p>Interested in cloud, Linux, or open source? Find me online.</p></div><div class="social-links"><a href="https://www.linkedin.com/in/andrew-st-clair-a0a8a8b6/">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/andrew-stclair">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.credly.com/users/andrew-st-clair.538052b8">Credly <span aria-hidden="true">↗</span></a></div></div></section>
+	</main>
+	<footer class="site-footer"><div class="container footer-inner"><span>© {{ "now" | date: "%Y" }} Andrew St Clair</span><span>BUILT WITH CURIOSITY <span class="accent">✳</span></span><a href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
 </html>

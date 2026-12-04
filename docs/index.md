@@ -7,10 +7,9 @@ This project is a static site built with [Eleventy (11ty)](https://www.11ty.dev/
 ## Project Structure
 
 - `src/` - Main source directory for site content and configuration
-  - `blog.njk`, `feed.njk`, `index.njk`, etc. - Nunjucks templates for pages
+  - `index.njk` - Home page
   - `_data/` - Global data files (e.g., `site.json`)
   - `_includes/` - Reusable template partials (Liquid and Nunjucks)
-  - `blog-posts/` - Individual blog post files
   - `css/` - Stylesheets for the site
 - `package.json` - Project dependencies and scripts
 - `README.md` - Project overview and basic instructions
@@ -18,7 +17,6 @@ This project is a static site built with [Eleventy (11ty)](https://www.11ty.dev/
 
 ## Documentation Index
 
-- [Creating Blog Posts](creating-blog-posts.md)
 - [Site Configuration](site-configuration.md)
 - [Development](development.md)
 

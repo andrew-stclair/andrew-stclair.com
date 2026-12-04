@@ -55,6 +55,7 @@ h1 span, h2 span:not(.accent):not(.section-number) { color: #a4ada1; }
 .visual-cross { position: absolute; font-family: monospace; }.cross-one { left: 18%; top: 26%; }.cross-two { right: 18%; bottom: 26%; }
 .ticker { border-block: 1px solid var(--border); background: #171b17; overflow: hidden; }
 .ticker-inner { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; white-space: nowrap; color: #afb9aa; font-family: monospace; font-size: .68rem; font-weight: 700; letter-spacing: .12em; }
+.ticker-inner:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .ticker i { color: var(--accent); font-style: normal; font-size: 1rem; }
 .section { padding-block: 7.5rem; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; }
